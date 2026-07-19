@@ -1,0 +1,6 @@
+{
+  "name": "Today's Weather",
+  "description": "WeatherAPI를 활용하여 전 세계 도시의 실시간 날씨와 예보를 알려주는 세련된 날씨 웹앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
